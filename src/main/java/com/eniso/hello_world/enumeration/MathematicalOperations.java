@@ -1,27 +1,56 @@
-/*
- * To change this license header, choose License Headers in Project Properties.
- * To change this template file, choose Tools | Templates
- * and open the template in the editor.
- */
 package com.eniso.hello_world.enumeration;
 
 /**
+ * Mathematical operations enumeration.
  *
  * @author Houssem
  */
 public enum MathematicalOperations {
-    ADDITION("Addition"),
-    SUBTRACTION("Subtraction"),
-    MULTIPLICATION("Multiplication"),
-    DIVISION("Division");
-    private String label;
 
-    private MathematicalOperations(String label) {
-        this.label = label;
+    /**
+     * Addition operation.
+     */
+    ADDITION("Addition"),
+
+    /**
+     * Subtraction operation.
+     */
+    SUBTRACTION("Subtraction"),
+
+    /**
+     * Multiplication operation.
+     */
+    MULTIPLICATION("Multiplication"),
+
+    /**
+     * Division operation.
+     */
+    DIVISION("Division");
+
+    /**
+     * Operation label.
+     */
+    private final String label;
+
+    /**
+     * Constructor for mathematical operations.
+     *
+     * @param operationLabel the label of the operation
+     */
+    MathematicalOperations(final String operationLabel) {
+        this.label = operationLabel;
     }
 
+    /**
+     * Gets the label of the operation.
+     *
+     * @return the operation label
+     */
     public String getLabel() {
         return label;
     }
-
 }
+
+
+
+

@@ -102,7 +102,40 @@
     </repositories>
     <reporting>
         <plugins>
-            
+            <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-pmd-plugin</artifactId>
+            <version>3.21.2</version>
+
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-checkstyle-plugin</artifactId>
+                <version>3.1.2</version>
+
+            </plugin>
+            <plugin>
+                <groupId>com.github.spotbugs</groupId>
+                <artifactId>spotbugs-maven-plugin</artifactId>
+                <version>4.8.3.0</version>
+                <configuration>
+                    <effort>Max</effort>
+                    <threshold>Medium</threshold>
+                    <failOnError>true</failOnError>
+
+                    <!-- Formats de sortie -->
+                    <xmlOutput>true</xmlOutput>
+                    <htmlOutput>true</htmlOutput>
+
+                    <!-- Répertoires de sortie -->
+                    <xmlOutputDirectory>target/spotbugs-reports</xmlOutputDirectory>
+                    <outputDirectory>target/spotbugs-reports</outputDirectory>
+                </configuration>
+
+            </plugin>
+
+
+
         </plugins>
     </reporting>
 </project>
