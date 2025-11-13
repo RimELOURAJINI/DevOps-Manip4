@@ -90,6 +90,24 @@
                     </execution>
                 </executions>
             </plugin>
+
+            <plugin>
+                <groupId>com.github.spotbugs</groupId>
+                <artifactId>spotbugs-maven-plugin</artifactId>
+                <version>4.8.3.0</version>
+                <configuration>
+
+                    <xmlOutputDirectory>target/spotbugs-reports</xmlOutputDirectory>
+                    <failOnError>true</failOnError>
+
+                    <!-- Formats de sortie -->
+                    <xmlOutput>true</xmlOutput>
+
+
+
+                </configuration>
+
+            </plugin>
         </plugins>
     </build>
     <repositories>
@@ -114,25 +132,7 @@
                 <version>3.1.2</version>
 
             </plugin>
-            <plugin>
-                <groupId>com.github.spotbugs</groupId>
-                <artifactId>spotbugs-maven-plugin</artifactId>
-                <version>4.8.3.0</version>
-                <configuration>
-                    <effort>Max</effort>
-                    <threshold>Medium</threshold>
-                    <failOnError>true</failOnError>
 
-                    <!-- Formats de sortie -->
-                    <xmlOutput>true</xmlOutput>
-                    <htmlOutput>true</htmlOutput>
-
-                    <!-- Répertoires de sortie -->
-                    <xmlOutputDirectory>target/spotbugs-reports</xmlOutputDirectory>
-                    <outputDirectory>target/spotbugs-reports</outputDirectory>
-                </configuration>
-
-            </plugin>
 
 
 
